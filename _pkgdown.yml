@@ -1,6 +1,13 @@
 url: https://pkg.mitchelloharawild.com/icons
 
 template:
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The icons hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
   params:
     bootswatch: cosmo
   includes:
